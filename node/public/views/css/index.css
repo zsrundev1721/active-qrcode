@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+.d-kf-main {
+    height: 100%;
+    background: url('../imag/bg1.jpg') no-repeat;
+    background-size: 100%;
+    position: relative;
+}
+
+.d-kf-main .d-zh-one {
+    border: 1px solid #a09e9ebf;
+    position: absolute;
+    width: 70%;
+    margin: 0 auto;
+    top: 20%;
+    left: 0;
+    right: 0;
+    padding: 0.2rem;
+    border-radius: 0.1rem;
+    text-align: center;
+    font-size: 0.5rem;
+    box-shadow: 3px 2px 5px 0px #a09e9ebf;
+
+}
+
+.icon {
+    vertical-align: middle;
+    margin-right: 0.1rem;
+}
+
+.d-zh-txt {
+    vertical-align: middle;
+}
+
+.d-zh-tow {
+    width: 70%;
+    margin: 0 auto;
+    top: 30%;
+    left: 0;
+    right: 0;
+    position: absolute;
+}
+
+.d-zh-tow .d-1 {
+    border: 1px solid #b3d8ff;
+    width: 60%;
+    text-align: center;
+    line-height: 1rem;
+    height: 1rem;
+    margin: 0.5rem auto;
+    border-radius: 0.1rem;
+    color: #409eff;
+    background: #ecf5ff;
+}
+
+.d-zh-three {
+    border: 1px solid rgba(126, 122, 122, 0.562);
+    position: absolute;
+    width: 65%;
+    margin: 0 auto;
+    top: 65%;
+    left: 0;
+    right: 0;
+    padding: 0.4rem;
+    border-radius: 0.1rem;
+}
+
+.d-zh-three p {
+    padding: .05rem;
+}
+
+.fiex {
+    position: fixed;
+    width: 100%;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.301);
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    display: none;
+    transition: all 1s linear;
+    overflow: hidden;
+}
+
+.fiex-img {
+
+    width: 6rem;
+    height: 6.6rem;
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+    top: 50%;
+    margin-top: -3.3rem;
+}
+
+.shutdown {
+    position: absolute;
+    right: 1.1rem;
+    top: 50%;
+    margin-top: -4.3rem;
+}
